@@ -30,7 +30,7 @@
     ],
     "content": "post content",
     "contentType": "text/markdown",
-    "count": 50,
+    "count": 1,
     "description": "description",
     "id": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/",
     "origin": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/",
