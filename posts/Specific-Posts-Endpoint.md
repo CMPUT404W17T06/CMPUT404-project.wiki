@@ -1,3 +1,153 @@
-# Return
+# Get
+### Return
+```json
+{
+    "author": {
+        "displayName": "braedy2",
+        "github": "https://github.com/kuzi117",
+        "host": "http://localhost:8000/",
+        "id": "http://localhost:8000/author/abc0edbdf636417893b7d13ba8d90f10/",
+        "url": "http://localhost:8000/author/abc0edbdf636417893b7d13ba8d90f10/"
+    },
+    "categories": [
+        "category 1",
+        "category 2"
+    ],
+    "comments": [
+        {
+            "author": {
+                "displayName": "braedy2",
+                "github": "https://github.com/kuzi117",
+                "host": "http://localhost:8000/",
+                "id": "http://localhost:8000/author/abc0edbdf636417893b7d13ba8d90f10/",
+                "url": "http://localhost:8000/author/abc0edbdf636417893b7d13ba8d90f10/"
+            },
+            "comment": "comment 1",
+            "contentType": "text/markdown",
+            "id": "ae66c38a-3b36-47b2-9612-755d191debe4",
+            "published": "2017-03-18T03:26:53.396844Z"
+        }
+    ],
+    "content": "post content",
+    "contentType": "text/markdown",
+    "count": 50,
+    "description": "description",
+    "id": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/",
+    "origin": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/",
+    "published": "2017-03-18T03:24:06.710739Z",
+    "size": 1,
+    "source": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/",
+    "title": "title",
+    "unlisted": false,
+    "visibility": "PUBLIC"
+}
 
-# Errors
+```
+# POST
+Creates a new post.
+##### Required Fields
+ * `author`
+ * `title`
+ * `content`
+ * `contentType`
+ * `visibility`
+
+##### Optional Fields
+ * `published` (default `now`)
+ * `unlisted` (default `False`)
+ * `description` (default `empty`)
+
+###### Notes
+ * `author` must be the id of an author that exists on this node.
+ * `contentType` must be one of `text/plain`, `text/markdown`, `image/*; base64`
+   where `*` is a valid image type
+ * if `contentType` is `image/*; base64` then `content` must be a base64 encoded
+   bytestring.
+ * `visibility` must be one of `PUBLIC`, `FOAF`, `FRIENDS`, `PRIVATE`,
+   `SERVERONLY`
+ * `published` must be a valid time string
+ * `unlisted` must be one of `true`, `True`, `false`, `False`
+
+### Return
+
+
+### Errors
+#### 400 Bad Request
+The request was not valid for some reason, see example responses for cases.
+
+##### Example Responses
+###### Malformed JSON
+
+
+```json
+{
+    "json": "{"
+}
+```
+###### Bad resource id
+
+
+```json
+{
+    "post_id": "http://localhost:8000/posts/a"
+}
+```
+###### Bad `contentType` field
+
+
+```json
+{
+    "contentType": "audio/mp3"
+}
+```
+
+###### Bad `visibility` field
+
+
+```json
+{
+    "visibility": "BUDDIES"
+}
+```
+
+###### Bad `published` field
+
+
+```json
+{
+    "published": "2005"
+}
+```
+
+###### Bad `unlisted` field
+
+
+```json
+{
+    "unlisted": "yes"
+}
+```
+
+#### 409 Conflict
+A post already exists at this id and is conflicting with the creation of this
+new post.
+##### Example Response
+```json
+{
+    "post_id": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/"
+}
+```
+
+#### 422 Unproccessable Entity
+The server could not complete the request due to missing fields.
+##### Example Response
+```json
+{
+    "required": [
+        "author",
+        "title",
+        "content",
+        "contentType"
+    ]
+}
+```
