@@ -1,3 +1,3 @@
 Welcome to the Dash wiki!
 
-[Specific Posts](../Specific-Posts-Endpoint)
+[REST API Posts](../REST-API-Posts)
