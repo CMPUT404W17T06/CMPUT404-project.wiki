@@ -1,3 +1,8 @@
+### Table of Contents
+* [GET](#GET)
+* [POST](#POST)
+* [DELETE](#DELETE)
+
 # GET
 Retrieves a specific post.
 ### Return
