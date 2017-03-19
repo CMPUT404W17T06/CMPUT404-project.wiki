@@ -100,6 +100,7 @@ Creates a new post. Accepts a JSON body detailing the new post.
  * `categories` must be a list of strings, each string is a category
  * `visibleTo` must be a list of URIs, each URI is and authorId (not necessarily
    local to this server)
+   * if `visibleTo` is set `visiblity` must be `PRIVATE`
 
 ### Return on Success
 Status code: `200` with body:
@@ -170,6 +171,16 @@ The request was not valid for some reason, see example responses for cases.
     "visibleTo": [
         "",
         "http://me"
+    ]
+}
+```
+
+###### `visibleTo` and `visibility` mismatch
+```json
+{
+    "visibility": "PUBLIC",
+    "visibleTo": [
+        "http://localhost:8000/author/abc0edbdf636417893b7d13ba8d90f10/"
     ]
 }
 ```
