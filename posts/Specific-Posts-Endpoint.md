@@ -1,5 +1,7 @@
 # GET
+Retrieves a specific post.
 ### Return
+Status code `200` with body:
 ```json
 {
     "author": {
@@ -41,8 +43,28 @@
     "unlisted": false,
     "visibility": "PUBLIC"
 }
-
 ```
+
+### Errors
+#### 400 Bad Request
+The request was not valid for some reason, see example responses for cases.
+
+##### Example Responses
+###### Bad Resource id
+```json
+{
+    "post_id": "http://localhost:8000/posts/a"
+}
+```
+
+#### 404 Not Found
+##### Example Response
+```json
+{
+    "post_id": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/"
+}
+```
+
 # POST
 Creates a new post. Accepts a JSON body detailing the new post.
 
