@@ -1,4 +1,4 @@
-# Get
+# GET
 ### Return
 ```json
 {
@@ -44,18 +44,21 @@
 
 ```
 # POST
-Creates a new post.
-##### Required Fields
+Creates a new post. Accepts a JSON body detailing the new post.
+
+##### Required Body Fields
  * `author`
  * `title`
  * `content`
  * `contentType`
  * `visibility`
 
-##### Optional Fields
+##### Optional Body Fields
  * `published` (default `now`)
  * `unlisted` (default `False`)
  * `description` (default `empty`)
+ * `categories` (default `[]`)
+ * `visibleTo` (default `[]`)
 
 ###### Notes
  * `author` must be the id of an author that exists on this node.
@@ -67,9 +70,17 @@ Creates a new post.
    `SERVERONLY`
  * `published` must be a valid time string
  * `unlisted` must be one of `true`, `True`, `false`, `False`
+ * `categories` must be a list of strings, each string is a category
+ * `visibleTo` must be a list of URIs, each URI is and authorId (not necessarily
+   local to this server)
 
-### Return
-
+### Return on Success
+Status code: `200` with body:
+```json
+{
+    "created": "http://localhost:8000/posts/db78522d2b904e64afc63adda531cec8/"
+}
+```
 
 ### Errors
 #### 400 Bad Request
@@ -77,24 +88,20 @@ The request was not valid for some reason, see example responses for cases.
 
 ##### Example Responses
 ###### Malformed JSON
-
-
 ```json
 {
     "json": "{"
 }
 ```
+
 ###### Bad resource id
-
-
 ```json
 {
     "post_id": "http://localhost:8000/posts/a"
 }
 ```
+
 ###### Bad `contentType` field
-
-
 ```json
 {
     "contentType": "audio/mp3"
@@ -102,8 +109,6 @@ The request was not valid for some reason, see example responses for cases.
 ```
 
 ###### Bad `visibility` field
-
-
 ```json
 {
     "visibility": "BUDDIES"
@@ -111,8 +116,6 @@ The request was not valid for some reason, see example responses for cases.
 ```
 
 ###### Bad `published` field
-
-
 ```json
 {
     "published": "2005"
@@ -120,17 +123,34 @@ The request was not valid for some reason, see example responses for cases.
 ```
 
 ###### Bad `unlisted` field
-
-
 ```json
 {
     "unlisted": "yes"
 }
 ```
 
+###### Bad `categories` field
+```json
+{
+    "categories": "category 1, category 2"
+}
+
+```
+
+###### Bad `visibileTo` field
+```json
+{
+    "visibleTo": [
+        "",
+        "http://me"
+    ]
+}
+```
+
 #### 409 Conflict
 A post already exists at this id and is conflicting with the creation of this
 new post.
+
 ##### Example Response
 ```json
 {
@@ -140,6 +160,7 @@ new post.
 
 #### 422 Unproccessable Entity
 The server could not complete the request due to missing fields.
+
 ##### Example Response
 ```json
 {
@@ -149,5 +170,35 @@ The server could not complete the request due to missing fields.
         "content",
         "contentType"
     ]
+}
+```
+
+# DELETE
+Delete a post.
+
+### Return on Success
+Status code `200` with body:
+```json
+{
+    "deleted": "http://localhost:8000/posts/db78522d2b904e64afc63adda531cec8/"
+}
+```
+### Errors
+#### 400 Bad Request
+The request was not valid for some reason, see example responses for cases.
+
+##### Example Responses
+###### Bad Resource id
+```json
+{
+    "post_id": "http://localhost:8000/posts/a"
+}
+```
+
+#### 404 Not Found
+##### Example Response
+```json
+{
+    "post_id": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/"
 }
 ```
