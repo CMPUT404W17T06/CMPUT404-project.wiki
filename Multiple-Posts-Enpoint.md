@@ -1,0 +1,1 @@
+Getting multiple posts in one call, using pagination.
