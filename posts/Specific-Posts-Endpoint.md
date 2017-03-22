@@ -1,3 +1,5 @@
+This endpoint can be used to interact with single, specific posts. This includes adding, retrieving, updating, and deleting individual posts.
+
 ### Table of Contents
 * [GET](#GET)
 * [POST](#POST)
