@@ -1,1 +1,1 @@
-Getting multiple posts in one call, using pagination.
+This endpoint can be used to retrieve multiple posts at once, using pagination.
