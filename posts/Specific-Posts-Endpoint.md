@@ -1,10 +1,21 @@
 This endpoint can be used to interact with single, specific posts. This includes adding, retrieving, updating, and deleting individual posts.
 
 ### Table of Contents
+* [Accessing](#Accessing)
 * [GET](#GET)
 * [POST](#POST)
 * [PUT](#PUT)
 * [DELETE](#DELETE)
+
+# Accessing
+This endpoint can be accessed through:
+```json
+GET http://service/posts/<uuid>/
+POST http://service/posts/<uuid>/
+PUT http://service/posts/<uuid>/
+DELETE http://service/posts/<uuid>/
+```
+`POST` and `PUT` require attached JSON bodies.
 
 # GET
 Retrieves a specific post.
