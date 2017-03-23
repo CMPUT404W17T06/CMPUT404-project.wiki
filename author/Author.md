@@ -24,6 +24,8 @@ Status code `200` with body:
 }
 ```
 
+NOTE THAT FRIENDS AREN'T AVAILABLE YET
+
 ### Errors
 #### 400 Bad Request
 The request was not valid for some reason, see example responses for cases.
