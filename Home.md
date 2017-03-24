@@ -6,3 +6,6 @@ Endpoints for interacting with Posts:
 
 Endpoints for interacting with Authors:
 * [Author](Author)
+
+Endpoints for interacting with Comments:
+* [Comments](Comments)
