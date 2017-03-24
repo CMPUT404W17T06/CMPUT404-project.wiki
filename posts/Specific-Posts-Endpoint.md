@@ -72,7 +72,7 @@ The request was not valid for some reason, see example responses for cases.
 ###### Bad Resource id
 ```json
 {
-    "post_id": "http://localhost:8000/posts/a"
+    "post.id": "http://localhost:8000/posts/a"
 }
 ```
 
@@ -80,7 +80,7 @@ The request was not valid for some reason, see example responses for cases.
 ##### Example Response
 ```json
 {
-    "post_id": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/"
+    "post.id": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/"
 }
 ```
 
@@ -139,7 +139,7 @@ The request was not valid for some reason, see example responses for cases.
 ###### Bad resource id
 ```json
 {
-    "post_id": "http://localhost:8000/posts/a"
+    "post.id": "http://localhost:8000/posts/a"
 }
 ```
 
@@ -206,7 +206,7 @@ new post.
 ##### Example Response
 ```json
 {
-    "post_id": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/"
+    "post.id": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/"
 }
 ```
 
@@ -281,7 +281,7 @@ The request was not valid for some reason, see example responses for cases.
 ###### Bad resource id
 ```json
 {
-    "post_id": "http://localhost:8000/posts/a"
+    "post.id": "http://localhost:8000/posts/a"
 }
 ```
 
@@ -360,7 +360,7 @@ The request was not valid for some reason, see example responses for cases.
 ###### Bad Resource id
 ```json
 {
-    "post_id": "http://localhost:8000/posts/a"
+    "post.id": "http://localhost:8000/posts/a"
 }
 ```
 
@@ -368,6 +368,6 @@ The request was not valid for some reason, see example responses for cases.
 ##### Example Response
 ```json
 {
-    "post_id": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/"
+    "post.id": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/"
 }
 ```
