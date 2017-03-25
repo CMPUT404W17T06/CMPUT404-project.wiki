@@ -1,8 +1,8 @@
 This endpoint can be used to retrieve multiple posts at once, using pagination.
 
 ### Table of Contents
-* [Accessing](#Accessing)
-* [GET](#GET)
+* [Accessing](#accessing)
+* [GET](#get)
 
 # Accessing
 This endpoint can be accessed through:

@@ -1,11 +1,11 @@
 This endpoint can be used to interact with single, specific posts. This includes adding, retrieving, updating, and deleting individual posts.
 
 ### Table of Contents
-* [Accessing](#Accessing)
-* [GET](#GET)
-* [POST](#POST)
-* [PUT](#PUT)
-* [DELETE](#DELETE)
+* [Accessing](#accessing)
+* [GET](#get)
+* [POST](#post)
+* [PUT](#put)
+* [DELETE](#delete)
 
 # Accessing
 This endpoint can be accessed through:

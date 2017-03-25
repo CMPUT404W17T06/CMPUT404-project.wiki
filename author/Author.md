@@ -1,8 +1,8 @@
 This endpoint can be used to get single authors.
 
 ### Table of Contents
-* [Accessing](#Accessing)
-* [GET](#GET)
+* [Accessing](#accessing)
+* [GET](#get)
 # Accessing
 This endpoint can be accessed through:
 ```json
