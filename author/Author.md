@@ -19,9 +19,9 @@ Status code `200` with body:
 {
     "displayName": "braedy",
     "github": "https://github.com/kuzi117/",
-    "host": "http://localhost:8000/",
-    "id": "http://localhost:8000/author/abc0edbdf636417893b7d13ba8d90f10/",
-    "url": "http://localhost:8000/author/abc0edbdf636417893b7d13ba8d90f10/"
+    "host": "http://service/",
+    "id": "http://service/author/abc0edbdf636417893b7d13ba8d90f10/",
+    "url": "http://service/author/abc0edbdf636417893b7d13ba8d90f10/"
 }
 ```
 
@@ -36,7 +36,7 @@ The request was not valid for some reason, see example responses for cases.
 ###### Bad Resource id
 ```json
 {
-    "author_id": "http://localhost:8000/author/a"
+    "author_id": "http://service/author/a"
 }
 ```
 
@@ -44,6 +44,6 @@ The request was not valid for some reason, see example responses for cases.
 ##### Example Response
 ```json
 {
-    "author_id": "http://localhost:8000/author/c03f8127e3be4d5898a46e821e0c7200/"
+    "author_id": "http://service/author/c03f8127e3be4d5898a46e821e0c7200/"
 }
 ```

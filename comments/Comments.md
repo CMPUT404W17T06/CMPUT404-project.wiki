@@ -28,16 +28,16 @@ Status code `200` with body:
 ```json
 {
     "count": 1000,
-    "next": "http://localhost:8000/posts/db78522d2b904e64afc63adda531ceca/comments/?size=50&page=2",
-    "previous": "http://localhost:8000/posts/db78522d2b904e64afc63adda531ceca/comments/?size=50&page=0",
+    "next": "http://service/posts/db78522d2b904e64afc63adda531ceca/comments/?size=50&page=2",
+    "previous": "http://service/posts/db78522d2b904e64afc63adda531ceca/comments/?size=50&page=0",
     "query": "comments",
     "size": 50,
     "comments": [
         {
             "author": {
                 "displayName": "braedy",
-                "host": "http://localhost:8000/",
-                "id": "http://localhost:8000/author/abc0edbdf636417893b7d13ba8d90f10/"
+                "host": "http://service/",
+                "id": "http://service/author/abc0edbdf636417893b7d13ba8d90f10/"
             },
             "comment": "A comment",
             "contentType": "text/markdown",
@@ -84,7 +84,7 @@ You requested a page that didn't exist at your chosen size.
 ```json
 {
     "count": 100,
-    "last": "http://localhost:8000/posts/?size=50&page=1",
+    "last": "http://service/posts/?size=50&page=1",
     "posts": [],
     "query": "posts",
     "size": 0
@@ -95,7 +95,7 @@ You requested a page that didn't exist at your chosen size.
 ```json
 {
     "count": 100,
-    "first": "http://localhost:8000/posts/?size=50&page=0",
+    "first": "http://service/posts/?size=50&page=0",
     "posts": [],
     "query": "posts",
     "size": 0
@@ -186,26 +186,26 @@ Field may be malformed or doesn't match the url that was POST'd to.
 ###### Bad `id` field in `author` in `comment`
 ```json
 {
-    "comment.author.id": "http://bad"
+    "comment.author.id": "http:service"
 }
 ```
 ###### Bad `github` field in `author` in `comment`
 ```json
 {
-    "comment.author.github": "http://github"
+    "comment.author.github": "http:github"
 }
 ```
 
 ###### Bad `url` field in `author` in `comment`
 ```json
 {
-    "comment.author.url": "http://service"
+    "comment.author.url": "http:service"
 }
 ```
 ###### Bad `host` field in `author` in `comment`
 ```json
 {
-    "comment.author.host": "http://service"
+    "comment.author.host": "http:service"
 }
 ```
 
@@ -215,7 +215,7 @@ The post that this comment should be attached to does not exist.
 ##### Example Respose
 ```json
 {
-    "post.id": "http://localhost:8000/posts/db78522d2b904e64afc63adda531cece/"
+    "post.id": "http://service/posts/db78522d2b904e64afc63adda531cece/"
 }
 ```
 

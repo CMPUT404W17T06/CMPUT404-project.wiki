@@ -26,9 +26,9 @@ Status code `200` with body:
     "author": {
         "displayName": "braedy2",
         "github": "https://github.com/kuzi117",
-        "host": "http://localhost:8000/",
-        "id": "http://localhost:8000/author/abc0edbdf636417893b7d13ba8d90f10/",
-        "url": "http://localhost:8000/author/abc0edbdf636417893b7d13ba8d90f10/"
+        "host": "http://service/",
+        "id": "http://service/author/abc0edbdf636417893b7d13ba8d90f10/",
+        "url": "http://service/author/abc0edbdf636417893b7d13ba8d90f10/"
     },
     "categories": [
         "category 1",
@@ -39,9 +39,9 @@ Status code `200` with body:
             "author": {
                 "displayName": "braedy2",
                 "github": "https://github.com/kuzi117",
-                "host": "http://localhost:8000/",
-                "id": "http://localhost:8000/author/abc0edbdf636417893b7d13ba8d90f10/",
-                "url": "http://localhost:8000/author/abc0edbdf636417893b7d13ba8d90f10/"
+                "host": "http://service/",
+                "id": "http://service/author/abc0edbdf636417893b7d13ba8d90f10/",
+                "url": "http://service/author/abc0edbdf636417893b7d13ba8d90f10/"
             },
             "comment": "comment 1",
             "contentType": "text/markdown",
@@ -53,11 +53,11 @@ Status code `200` with body:
     "contentType": "text/markdown",
     "count": 1,
     "description": "description",
-    "id": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/",
-    "origin": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/",
+    "id": "http://service/posts/c03f8127e3be4d5898a46e821e0c7200/",
+    "origin": "http://service/posts/c03f8127e3be4d5898a46e821e0c7200/",
     "published": "2017-03-18T03:24:06.710739Z",
     "size": 1,
-    "source": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/",
+    "source": "http://service/posts/c03f8127e3be4d5898a46e821e0c7200/",
     "title": "title",
     "unlisted": false,
     "visibility": "PUBLIC"
@@ -72,7 +72,7 @@ The request was not valid for some reason, see example responses for cases.
 ###### Bad Resource id
 ```json
 {
-    "post.id": "http://localhost:8000/posts/a"
+    "post.id": "http://service/posts/a"
 }
 ```
 
@@ -80,7 +80,7 @@ The request was not valid for some reason, see example responses for cases.
 ##### Example Response
 ```json
 {
-    "post.id": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/"
+    "post.id": "http://service/posts/c03f8127e3be4d5898a46e821e0c7200/"
 }
 ```
 
@@ -120,7 +120,7 @@ Creates a new post. Accepts a JSON body detailing the new post.
 Status code: `200` with body:
 ```json
 {
-    "created": "http://localhost:8000/posts/db78522d2b904e64afc63adda531cec8/"
+    "created": "http://service/posts/db78522d2b904e64afc63adda531cec8/"
 }
 ```
 
@@ -139,7 +139,7 @@ The request was not valid for some reason, see example responses for cases.
 ###### Bad resource id
 ```json
 {
-    "post.id": "http://localhost:8000/posts/a"
+    "post.id": "http://service/posts/a"
 }
 ```
 
@@ -194,7 +194,7 @@ The request was not valid for some reason, see example responses for cases.
 {
     "visibility": "PUBLIC",
     "visibleTo": [
-        "http://localhost:8000/author/abc0edbdf636417893b7d13ba8d90f10/"
+        "http://service/author/abc0edbdf636417893b7d13ba8d90f10/"
     ]
 }
 ```
@@ -206,7 +206,7 @@ new post.
 ##### Example Response
 ```json
 {
-    "post.id": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/"
+    "post.id": "http://service/posts/c03f8127e3be4d5898a46e821e0c7200/"
 }
 ```
 
@@ -262,7 +262,7 @@ Fields that are not included will remain unchanged.
 Status code: `200` with body:
 ```json
 {
-    "updated": "http://localhost:8000/posts/db78522d2b904e64afc63adda531cec8/"
+    "updated": "http://service/posts/db78522d2b904e64afc63adda531cec8/"
 }
 ```
 
@@ -281,7 +281,7 @@ The request was not valid for some reason, see example responses for cases.
 ###### Bad resource id
 ```json
 {
-    "post.id": "http://localhost:8000/posts/a"
+    "post.id": "http://service/posts/a"
 }
 ```
 
@@ -336,7 +336,7 @@ The request was not valid for some reason, see example responses for cases.
 {
     "visibility": "PUBLIC",
     "visibleTo": [
-        "http://localhost:8000/author/abc0edbdf636417893b7d13ba8d90f10/"
+        "http://service/author/abc0edbdf636417893b7d13ba8d90f10/"
     ]
 }
 ```
@@ -348,7 +348,7 @@ Delete a post.
 Status code `200` with body:
 ```json
 {
-    "deleted": "http://localhost:8000/posts/db78522d2b904e64afc63adda531cec8/"
+    "deleted": "http://service/posts/db78522d2b904e64afc63adda531cec8/"
 }
 ```
 
@@ -360,7 +360,7 @@ The request was not valid for some reason, see example responses for cases.
 ###### Bad Resource id
 ```json
 {
-    "post.id": "http://localhost:8000/posts/a"
+    "post.id": "http://service/posts/a"
 }
 ```
 
@@ -368,6 +368,6 @@ The request was not valid for some reason, see example responses for cases.
 ##### Example Response
 ```json
 {
-    "post.id": "http://localhost:8000/posts/c03f8127e3be4d5898a46e821e0c7200/"
+    "post.id": "http://service/posts/c03f8127e3be4d5898a46e821e0c7200/"
 }
 ```

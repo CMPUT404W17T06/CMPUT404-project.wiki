@@ -29,16 +29,16 @@ Status code `200` with body:
     "query": "posts",
     "size": 50,
     "count": 1000,
-    "previous": "http://localhost:8000/posts/?size=50&page=1",
-    "next": "http://localhost:8000/posts/?size=50&page=3",
+    "previous": "http://service/posts/?size=50&page=1",
+    "next": "http://service/posts/?size=50&page=3",
     "posts": [
         {
             "author": {
                 "displayName": "braedy",
                 "github": "https://github.com/kuzi117/",
-                "host": "http://localhost:8000/",
-                "id": "http://localhost:8000/author/abc0edbdf636417893b7d13ba8d90f10/",
-                "url": "http://localhost:8000/author/abc0edbdf636417893b7d13ba8d90f10/"
+                "host": "http://service/",
+                "id": "http://service/author/abc0edbdf636417893b7d13ba8d90f10/",
+                "url": "http://service/author/abc0edbdf636417893b7d13ba8d90f10/"
             },
             "categories": [],
             "comments": [],
@@ -46,16 +46,16 @@ Status code `200` with body:
             "contentType": "text/plain",
             "count": 0,
             "description": "",
-            "id": "http://localhost:8000/posts/db78522d2b904e64afc63adda531ceca/",
-            "origin": "http://localhost:8000/posts/db78522d2b904e64afc63adda531ceca/",
+            "id": "http://service/posts/db78522d2b904e64afc63adda531ceca/",
+            "origin": "http://service/posts/db78522d2b904e64afc63adda531ceca/",
             "published": "2017-03-22T16:02:44.440295Z",
             "size": 0,
-            "source": "http://localhost:8000/posts/db78522d2b904e64afc63adda531ceca/",
+            "source": "http://service/posts/db78522d2b904e64afc63adda531ceca/",
             "title": "postTitle",
             "unlisted": true,
             "visibility": "PRIVATE",
             "visibleTo": [
-                "http://localhost:8000/author/abc0edbdf636417893b7d13ba8d90f10/"
+                "http://service/author/abc0edbdf636417893b7d13ba8d90f10/"
             ]
         },
         {
@@ -95,7 +95,7 @@ You requested a page that didn't exist at your chosen size.
 ```json
 {
     "count": 100,
-    "last": "http://localhost:8000/posts/?size=50&page=1",
+    "last": "http://service/posts/?size=50&page=1",
     "posts": [],
     "query": "posts",
     "size": 0
@@ -106,7 +106,7 @@ You requested a page that didn't exist at your chosen size.
 ```json
 {
     "count": 100,
-    "first": "http://localhost:8000/posts/?size=50&page=0",
+    "first": "http://service/posts/?size=50&page=0",
     "posts": [],
     "query": "posts",
     "size": 0
