@@ -1,0 +1,1 @@
+This endpoint can be used to deal with friends.
