@@ -3,6 +3,7 @@ This endpoint can be used to get single authors.
 ### Table of Contents
 * [Accessing](#accessing)
 * [GET](#get)
+
 # Accessing
 This endpoint can be accessed through:
 ```json
@@ -10,7 +11,7 @@ GET http://service/author/<uuid>/
 ```
 
 # GET
-Retrieves a specific author
+Retrieves a specific author.
 
 ### Return
 Status code `200` with body:
@@ -24,7 +25,8 @@ Status code `200` with body:
 }
 ```
 
-NOTE THAT FRIENDS AREN'T AVAILABLE YET
+NOTE THAT FRIENDS AREN'T AVAILABLE YET (THEY ARE AVAILABLE BY DIRECT REQUEST,
+NOT THROUGH THIS ENDPOINT)
 
 ### Errors
 #### 400 Bad Request
