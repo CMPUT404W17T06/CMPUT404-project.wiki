@@ -1,9 +1,9 @@
 This endpoint can be used to get and create comments on individual posts.
 
 ### Table of Contents
-* [Accessing](#Accessing)
-* [GET](#GET)
-* [POST](#POST)
+* [Accessing](#accessing)
+* [GET](#get)
+* [POST](#post)
 
 # Accessing
 This endpoint can be accessed through:
