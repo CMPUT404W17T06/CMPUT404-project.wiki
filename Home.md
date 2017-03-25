@@ -9,3 +9,6 @@ Endpoints for interacting with Authors:
 
 Endpoints for interacting with Comments:
 * [Comments](Comments)
+
+Endpoints for interacting with Friends:
+* [Friends](Friends)
