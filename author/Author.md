@@ -17,16 +17,31 @@ Retrieves a specific author.
 Status code `200` with body:
 ```json
 {
-    "displayName": "braedy",
-    "github": "https://github.com/kuzi117/",
+    "displayName": "user",
+    "github": "https://github.com/user/",
     "host": "http://service/",
     "id": "http://service/author/abc0edbdf636417893b7d13ba8d90f10/",
-    "url": "http://service/author/abc0edbdf636417893b7d13ba8d90f10/"
+    "url": "http://service/author/abc0edbdf636417893b7d13ba8d90f10/",
+    "friends": [
+        {
+            "displayName": "user2",
+            "host": "http://service/",
+            "id": "http://service/author/3b2603ff28d3478ca54b0d44d6a67e31/",
+            "url": "http://service/author/3b2603ff28d3478ca54b0d44d6a67e31/"
+        },
+        {
+          "..."
+        }
+    ],
 }
 ```
 
-NOTE THAT FRIENDS AREN'T AVAILABLE YET (THEY ARE AVAILABLE BY DIRECT REQUEST,
-NOT THROUGH THIS ENDPOINT)
+###### Notes
+* When gathering friends, if the node cannot authenticate with a remote server
+  to get information about a user fields will be filled in as well as possible.
+  This means `host`, `id`, and `url` will be set to a parsed version of the
+  remote user's id, but username will be set to `UnkownRemoteUser` since it
+  couldn't be determined from the id url.
 
 ### Errors
 #### 400 Bad Request
