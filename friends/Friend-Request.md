@@ -11,7 +11,8 @@ POST http://service/friendrequest/
 ```
 
 # POST
-Creates a friend request for a user and another (remote) user.
+Creates a friend request for a user and another (remote) user. Accepts a JSON
+body detailing a new friend request.
 
 ### Return
 Status code `200` with body:
