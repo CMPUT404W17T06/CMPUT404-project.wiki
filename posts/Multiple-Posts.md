@@ -8,6 +8,7 @@ This endpoint can be used to retrieve multiple posts at once, using pagination.
 This endpoint can be accessed through:
 ```json
 GET http://service/posts/
+GET http://service/author/posts
 ```
 
 # GET
@@ -64,6 +65,10 @@ Status code `200` with body:
     ]
 }
 ```
+
+###### Notes
+* `post.id` is not a UUID as in the spec but is the URI of the post in the
+  spirt of the rest of the spec and HATEOAS
 
 ### Errors
 #### 400 Bad Request

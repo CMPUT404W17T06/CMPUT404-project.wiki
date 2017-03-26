@@ -64,6 +64,10 @@ Status code `200` with body:
 }
 ```
 
+###### Notes
+* `id` is not a UUID as in the spec but is the URI of the post in the spirt of
+  the rest of the spec and HATEOAS
+
 ### Errors
 #### 400 Bad Request
 The request was not valid for some reason, see example responses for cases.
