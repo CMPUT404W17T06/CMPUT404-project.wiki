@@ -1,8 +1,8 @@
 Welcome to the Dash wiki!
 
 Endpoints for interacting with Posts:
-* [Multiple posts](Multiple-Posts-Endpoint)
-* [Specific posts](Specific-Posts-Endpoint)
+* [Multiple posts](Multiple-Posts)
+* [Specific posts](Specific-Posts)
 
 Endpoints for interacting with Authors:
 * [Author](Author)
