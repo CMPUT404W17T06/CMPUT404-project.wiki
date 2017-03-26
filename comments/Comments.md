@@ -115,12 +115,12 @@ Creates a new comment. Accepts a JSON body detailing a new comment.
  * `id`
  * `author`
    * `id`
+   * `host`
+   * `displayName`
 
 ##### Optional Body Fields
 * `comment`
   * `author`
-    * `host`
-    * `displayName`
     * `url`
     * `github`
 
