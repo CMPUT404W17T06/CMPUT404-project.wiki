@@ -11,6 +11,11 @@ GET http://service/posts/
 GET http://service/author/posts
 ```
 
+###### Notes
+* Currently, both endpoints serve the _same thing_. In the near future
+  `http://service/posts` will serve _only PUBLIC posts_ while
+  `http://service/author/posts` will serve _all posts except SERVERONLY_.
+
 # GET
 Retrieves a list of posts currently hosted on this node.
 
