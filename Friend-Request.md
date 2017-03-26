@@ -1,0 +1,1 @@
+This endpoint can be used for creating a friend request.
