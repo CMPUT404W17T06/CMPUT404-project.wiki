@@ -137,8 +137,7 @@ Status code: `200` with body:
 ### Errors
 #### 400 Bad Request
 The request was not valid for some reason, see example responses for cases. Note
-the dotted notation to denote that offending fields are missing from enclosed
-objects.
+the dotted notation to denote that offending fields are in enclosed objects.
 
 ##### Example Responses
 ###### Malformed JSON
@@ -176,6 +175,7 @@ Field may be malformed or doesn't match the url that was POST'd to.
     "comment.contentType": "text/pain"
 }
 ```
+
 ###### Bad `published` field in `comment`
 ```json
 {
@@ -189,6 +189,7 @@ Field may be malformed or doesn't match the url that was POST'd to.
     "comment.author.id": "http:service"
 }
 ```
+
 ###### Bad `github` field in `author` in `comment`
 ```json
 {
@@ -202,6 +203,7 @@ Field may be malformed or doesn't match the url that was POST'd to.
     "comment.author.url": "http:service"
 }
 ```
+
 ###### Bad `host` field in `author` in `comment`
 ```json
 {
