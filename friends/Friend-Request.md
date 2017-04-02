@@ -132,8 +132,8 @@ exist.
 ```
 
 #### 409 Conflict
-A friend request with these parameters already exists, there was no reason to
-remake it.
+A friend request with these parameters already exists or the requested user
+is already friends, there was no reason to remake it.
 
 ##### Example Response
 ```json
