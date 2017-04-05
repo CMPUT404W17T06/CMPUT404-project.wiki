@@ -9,6 +9,7 @@ This endpoint can be used to deal with friends.
 This endpoint can be accessed through:
 ```json
 GET http://service/author/<uuid>/friends/
+POST http://service/author/<uuid>/friends/
 ```
 
 # GET
