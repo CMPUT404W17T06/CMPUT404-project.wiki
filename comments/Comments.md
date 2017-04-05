@@ -162,7 +162,6 @@ the dotted notation to denote that offending fields are in enclosed objects.
 ```
 
 ###### Bad `post` field
-Field may be malformed or doesn't match the url that was POST'd to.
 ```json
 {
     "post": "localhost"
@@ -208,6 +207,14 @@ Field may be malformed or doesn't match the url that was POST'd to.
 ```json
 {
     "comment.author.host": "http:service"
+}
+```
+
+###### Mismatched `post` field and POST destination
+```json
+{
+    "post.id": "http://service/posts/4bfc0e99070448a8822d72a5fb8938e3/",
+    "query.post": "http://service/posts/bd9fcc98abab4bec867b9a2b3e2128ad/"
 }
 ```
 
