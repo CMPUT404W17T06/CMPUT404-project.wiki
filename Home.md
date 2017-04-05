@@ -13,3 +13,4 @@ Endpoints for interacting with Comments:
 Endpoints for interacting with Friends:
 * [Friends](Friends)
 * [Friend Request](Friend-Request)
+* [Friend Question](Friend-Question)
