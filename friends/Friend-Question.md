@@ -13,7 +13,7 @@ POST http://service/author/<uuid>/friends/
 ```
 
 # GET
-Asks if a single author is friends with another author.
+Asks if an author is friends with a single other author.
 
 ###### Notes
 * The first part of the URL (i.e. `http://service/author/<uuid>/`) must be the
