@@ -48,7 +48,7 @@ Status code `200` with body:
 The request was not valid for some reason, see example responses for cases.
 
 ##### Example Responses
-###### Bad Resource id
+###### Bad resource id
 ```json
 {
     "author_id": "http://service/author/a"
