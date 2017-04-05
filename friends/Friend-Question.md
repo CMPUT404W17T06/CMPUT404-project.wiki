@@ -8,11 +8,44 @@ These endpoints can be used to ask if an author is friends with another author.
 # Accessing
 This endpoint can be accessed through:
 ```json
-GET http://service/author/<uuid>/friends/otherservice/author/<uuid>
+GET http://service/author/<uuid>/friends/otherservice/author/<uuid>/
 POST http://service/author/<uuid>/friends/
 ```
 
 # GET
+Asks if a single author is friends with another author.
+
+###### Notes
+* The first part of the URL (i.e. `http://service/author/<uuid>/`) must be the
+  author id URL for a local author.
+* The second part of the URL (i.e. `otherservice/author/<uuid>/`) prepended with
+  either `http://` or `https://` must be a valid author URL locally or remotely.
+
+### Return
+Status code `200` with body:
+```json
+{
+    "query": "friends",
+    "authors": [
+        "http://service/author/abc0edbdf636417893b7d13ba8d90f10/",
+        "http://otherservice/author/3b2603ff28d3478ca54b0d44d6a67e31/"
+    ],
+    "friends": false
+}
+```
+
+### Errors
+#### 400 Bad Request
+###### Bad resource id
+```json
+{
+    "author_id": "http://service/author/a"
+}
+```
+
+#### 404 Not Found
+The local author that this friend request should have been attached to did not
+exist.
 
 # POST
 Asks if multiple authors are friends with the author in question. Given a list
@@ -96,6 +129,10 @@ The request was not valid for some reason, see example responses for cases.\
     "query.author": "http://service/author/bd9fcc98abab4bec867b9a2b3e2128ad/"
 }
 ```
+
+#### 404 Not Found
+The local author that this friend request should have been attached to did not
+exist.
 
 #### 422 Unproccessable Entity
 The server could not complete the request due to missing fields.
