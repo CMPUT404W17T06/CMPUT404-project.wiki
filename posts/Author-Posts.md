@@ -42,7 +42,7 @@ Status code `200` with body:
             },
             "categories": [],
             "comments": [],
-            "content": "this is a post from a POST",
+            "content": "this is a post from a user!",
             "contentType": "text/plain",
             "count": 0,
             "description": "",
